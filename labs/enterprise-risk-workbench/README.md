@@ -41,7 +41,7 @@ The included seed uses deliberately identical UUIDs in separate tenants. Compare
 
 - Backend: eight Spring Boot integration tests exercise authentication, cross-tenant access, viewer restrictions, creation, tenant injection and validation against PostgreSQL.
 - Frontend: six executable Node tests cover counts and combined risk filtering; Angular production build is part of the CI workflow.
-- [Continuous integration](https://github.com/nordesteiasolucoes/nordesteiasolucoes/actions) runs backend tests against a dedicated PostgreSQL service, frontend tests and build. Check the linked run for actual results.
+- [Continuous integration](https://github.com/nordesteiasolucoes/nordesteiasolucoes/actions) runs backend tests against a dedicated PostgreSQL service, frontend tests and build. [Initial CI run: passed](https://github.com/nordesteiasolucoes/nordesteiasolucoes/actions/runs/52635422382). Eight backend integration tests and six frontend logic tests passed, as did the Angular production build.
 
 ## Security boundaries and limitations
 
