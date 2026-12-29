@@ -31,8 +31,9 @@ Independent executable examples using synthetic data. These assistant-assisted d
 | --- | --- | --- |
 | [Java 21 — Tenant isolation](labs/tenant-isolation-java/README.md) | Tenant-scoped access, role permissions, audit boundaries | 12 checks passed |
 | [Node.js — Document review](labs/document-review-node/README.md) | Validation, duplicate detection, review integrity, replay prevention | 9 tests passed |
+| [Enterprise Risk Workbench](labs/enterprise-risk-workbench/README.md) | Spring Boot REST API, Angular dashboard, PostgreSQL and role/tenant boundaries | 6 frontend logic tests passed; see CI |
 
-[Browse source and run instructions](labs/README.md) · [Passing GitHub Actions run](https://github.com/nordesteiasolucoes/nordesteiasolucoes/actions/runs/52578518357)
+[Browse source and run instructions](labs/README.md) · [Existing lab CI: passed](https://github.com/nordesteiasolucoes/nordesteiasolucoes/actions/runs/52578518357) · [Workbench CI](https://github.com/nordesteiasolucoes/nordesteiasolucoes/actions/runs/52635422382)
 
 ## Engineering toolkit
 
