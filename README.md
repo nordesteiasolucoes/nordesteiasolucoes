@@ -4,7 +4,7 @@
 
 Fortaleza, Brazil (UTC−3) · Remote, flexible contracts
 
-[LinkedIn](https://www.linkedin.com/in/jader-jackson/) · [Selected engineering work](portfolio/README.md)
+[LinkedIn](https://www.linkedin.com/in/jader-jackson/) · [Selected engineering work](portfolio/README.md) · [Engineering labs](labs/README.md)
 
 I build software for real organizational workflows: multi-tenant SaaS, secure APIs, procurement intelligence, document automation, healthcare and education technology. My work connects requirements, domain modeling, software development, data integrity, quality engineering and deployment.
 
@@ -20,6 +20,17 @@ I build software for real organizational workflows: multi-tenant SaaS, secure AP
 | **FormaCE / LCC na Rede** — Educational technology | Institutional web platforms, educational technology, digital inclusion | [Contribution overview](portfolio/formace-lcc.md) |
 
 [Browse all projects](portfolio/README.md)
+
+## Engineering labs
+
+Independent executable examples using synthetic data. These assistant-assisted demonstrations are separate from commercial projects and include documented limitations.
+
+| Lab | Technical focus | Local verification |
+| --- | --- | --- |
+| [Java 21 — Tenant isolation](labs/tenant-isolation-java/README.md) | Tenant-scoped access, role permissions, audit boundaries | 12 checks passed |
+| [Node.js — Document review](labs/document-review-node/README.md) | Validation, duplicate detection, review integrity, replay prevention | 9 tests passed |
+
+[Browse source and run instructions](labs/README.md) · [CI workflow runs](https://github.com/nordesteiasolucoes/nordesteiasolucoes/actions)
 
 ## Engineering toolkit
 
