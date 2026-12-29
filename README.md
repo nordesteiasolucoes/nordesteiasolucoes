@@ -8,6 +8,8 @@ Fortaleza, Brazil (UTC−3) · Available for remote, part-time and project-based
 
 I build software for real organizational workflows: multi-tenant SaaS, secure APIs, procurement intelligence, document automation, healthcare and education technology. My work connects requirements, domain modeling, software development, data integrity, quality engineering and deployment.
 
+**Nordeste IA** is my personal engineering and innovation lab: a space for independent technical experimentation, learning, and public portfolio demonstrations. The commercial and institutional projects below are presented separately as professional case studies, with their respective confidentiality and ownership boundaries.
+
 ## Selected work
 
 | Project | Engineering focus | Explore |
