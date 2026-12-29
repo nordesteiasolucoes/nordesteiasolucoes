@@ -1,0 +1,35 @@
+<header class="top"><div><span class="brand">NORDESTE IA / ENGINEERING LAB</span><h1>Risk workbench</h1><p>Tenant-scoped synthetic risk records</p></div>
+  @if (scope(); as current) { <div class="account"><span>{{current.tenant}} · {{current.canWrite ? 'Editor' : 'Viewer'}}</span><button class="secondary" (click)="disconnect()">Disconnect</button></div> }
+</header>
+<main>
+  @if (error()) { <p class="error" role="alert">{{error()}}</p> }
+  @if (!scope()) {
+    <section class="login panel"><h2>Connect to the local lab</h2><p>Use an account configured in the backend environment. Credentials stay in memory; the backend owns authorization.</p>
+      <form (ngSubmit)="connect()">
+        <label>Demo account<select name="username" [(ngModel)]="username"><option>alpha-viewer</option><option>alpha-editor</option><option>beta-editor</option></select></label>
+        <label>Password<input name="password" type="password" autocomplete="off" [(ngModel)]="password" required></label>
+        <button type="submit" [disabled]="busy() || !password">{{busy() ? 'Connecting…' : 'Connect'}}</button>
+      </form>
+    </section>
+  } @else {
+    <section class="stats" aria-label="Tenant risk overview">
+      <div class="panel"><small>Total records</small><strong>{{stats().total}}</strong></div>
+      <div class="panel"><small>Open</small><strong>{{stats().open}}</strong></div>
+      <div class="panel"><small>High priority open</small><strong class="priority">{{stats().highOpen}}</strong></div>
+      <div class="panel"><small>Mitigated</small><strong>{{stats().mitigated}}</strong></div>
+    </section>
+    @if (scope()?.canWrite) {
+      <section class="panel"><h2>Add synthetic record</h2><form class="inline" (ngSubmit)="create()">
+        <label>Title<input name="title" maxlength="120" [(ngModel)]="title" required></label>
+        <label>Severity<select name="newSeverity" [(ngModel)]="newSeverity"><option>LOW</option><option>MEDIUM</option><option>HIGH</option></select></label>
+        <button [disabled]="busy() || !title.trim()">Add record</button>
+      </form></section>
+    }
+    <section class="panel"><h2>Risk register</h2><div class="inline filters"><label>Search title<input [ngModel]="query()" (ngModelChange)="query.set($event)" placeholder="Search records"></label><label>Severity<select [ngModel]="severity()" (ngModelChange)="severity.set($event)"><option>ALL</option><option>LOW</option><option>MEDIUM</option><option>HIGH</option></select></label></div>
+      <div class="table-wrap"><table><thead><tr><th>Record</th><th>Severity</th><th>Status</th></tr></thead><tbody>
+        @for (row of visible(); track row.id) { <tr><td>{{row.title}}</td><td><span class="tag" [class.high]="row.severity === 'HIGH'">{{row.severity}}</span></td><td>{{row.status}}</td></tr> }
+        @empty { <tr><td colspan="3">No matching records.</td></tr> }
+      </tbody></table></div>
+    </section>
+  }
+</main>
