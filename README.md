@@ -1,47 +1,52 @@
 # Jader Jackson
 
-**Software Engineer | Full Stack Java & Angular | Enterprise SaaS | Automation**
+**Full Stack Software Engineer · Java & Spring Boot · Angular · Enterprise SaaS**
 
-Fortaleza, Brazil · UTC−3
+Fortaleza, Brazil (UTC−3) · Remote, flexible contracts
 
-[LinkedIn](https://www.linkedin.com/in/jader-jackson/) · [GitHub](https://github.com/nordesteiasolucoes)
+[LinkedIn](https://www.linkedin.com/in/jader-jackson/) · [Selected engineering work](portfolio/README.md)
 
-I build business software with a focus on secure multi-tenant architecture, reliable APIs, data integrity and practical automation. My work spans occupational risk management, digital healthcare and education technology.
+I build software for real organizational workflows: multi-tenant SaaS, secure APIs, procurement intelligence, document automation, healthcare and education technology. My work connects requirements, domain modeling, software development, data integrity, quality engineering and deployment.
 
-## Engineering focus
+## Selected work
 
-| Domain | Technologies and practices |
+| Project | Engineering focus | Explore |
+| --- | --- | --- |
+| **GRO** — Occupational risk management SaaS | Java 21, Spring Boot, Angular, PostgreSQL, multi-tenancy | [Case study](portfolio/gro.md) |
+| **SAPsi** — Psychological care management | Vite, Supabase, PostgreSQL, authentication, automated testing | [Case study](portfolio/sapsi.md) · [Public portfolio](https://github.com/nordesteiasolucoes/sapsi-portfolio) |
+| **Nordeste IA Radar** — Public procurement intelligence | Java, Spring Boot, Angular, ingestion pipelines, risk scoring | [Case study](portfolio/nordeste-ia-radar.md) |
+| **SIGEL / SELICE** — Supervised internship management | Institutional workflows, requirements, Java APIs, PostgreSQL | [Case study](portfolio/sigel-selice.md) |
+| **Intelligent document ingestion** — GRO engineering initiative | Human-in-the-loop review, mapping, authorization, auditability | [Case study](portfolio/document-engine.md) |
+| **FormaCE / LCC na Rede** — Educational technology | Institutional web platforms, educational technology, digital inclusion | [Contribution overview](portfolio/formace-lcc.md) |
+
+[Browse all projects](portfolio/README.md)
+
+## Engineering toolkit
+
+| Area | Technologies and practices |
 | --- | --- |
-| Backend | Java 21, Spring Boot, REST APIs, JPA/Hibernate |
-| Frontend | Angular, TypeScript, JavaScript |
-| Data | PostgreSQL, Redis, Flyway, row-level security |
-| Security | OAuth 2.0, role-based access, tenant isolation |
-| Infrastructure | Docker, Linux, Supabase, Netlify |
-| Automation | Document ingestion, human-in-the-loop validation, workflow automation |
+| Backend | Java 21 · Spring Boot · REST APIs · JPA/Hibernate |
+| Frontend | Angular · TypeScript · JavaScript · Vite |
+| Data | PostgreSQL · Redis · Flyway · Relational modeling |
+| Security | OAuth 2.0 · Role-based authorization · Multi-tenant isolation |
+| Delivery | Git · Docker · Linux · Supabase · Netlify · Automated testing |
+| Automation | Document ingestion · Structured data mapping · Human-in-the-loop review |
 
-## Selected projects
+## How I work
 
-### [SAPsi — Digital healthcare software](https://github.com/nordesteiasolucoes/sapsi-portfolio)
-Public engineering case study covering architecture, quality and security practices for a psychological care management application.
-
-### GRO — Occupational risk management SaaS
-Commercial multi-tenant platform built with Java, Spring Boot, Angular and PostgreSQL. Engineering work includes tenant isolation, access control, database migrations and occupational safety workflows.
-
-### Intelligent document ingestion
-Development work on document mapping, structured data extraction, human review, traceability and reversible imports.
-
-Commercial source code and customer data remain private. Public demonstrations are separated from production systems.
+- Translate business requirements into maintainable software and clear domain rules.
+- Design authorization and data boundaries as part of the application architecture.
+- Validate changes with tests, migrations and controlled release workflows.
+- Document decisions and evidence without exposing sensitive information.
 
 ## Collaboration
 
-Open to remote contract, part-time, consulting and project-based opportunities in backend engineering, full-stack development, SaaS and automation.
+Available for **remote, part-time, consulting and project-based contracts**, especially Java/Spring Boot, Angular, SaaS engineering and automation. I prefer flexible, asynchronous delivery with pre-arranged coordination meetings.
 
-I prefer asynchronous delivery and flexible schedules, with coordination meetings arranged in advance.
-
-**Contact:** [Connect on LinkedIn](https://www.linkedin.com/in/jader-jackson/)
+[Contact me on LinkedIn](https://www.linkedin.com/in/jader-jackson/)
 
 ---
 
-### Português
+**Português:** Desenvolvedor Full Stack com experiência em sistemas SaaS, Java, Spring Boot, Angular, PostgreSQL, automação e soluções institucionais. Disponível para contratos remotos por entregas, consultoria e horários flexíveis.
 
-Desenvolvedor Full Stack com atuação em Java, Spring Boot, Angular, SaaS multiempresa, segurança e automação. Disponível para contratos remotos, consultoria e projetos por entrega, com horários flexíveis.
+Commercial source code, institutional systems and sensitive data remain private. Case studies distinguish documented contributions from ongoing development.
