@@ -2,7 +2,7 @@
 
 **Full Stack Software Engineer · Java & Spring Boot · Angular · Enterprise SaaS**
 
-Fortaleza, Brazil (UTC−3) · Remote, flexible contracts
+Fortaleza, Brazil (UTC−3) · Available for remote, part-time and project-based contracts
 
 [LinkedIn](https://www.linkedin.com/in/jader-jackson/) · [Selected engineering work](portfolio/README.md) · [Engineering labs](labs/README.md)
 
@@ -30,7 +30,7 @@ Independent executable examples using synthetic data. These assistant-assisted d
 | [Java 21 — Tenant isolation](labs/tenant-isolation-java/README.md) | Tenant-scoped access, role permissions, audit boundaries | 12 checks passed |
 | [Node.js — Document review](labs/document-review-node/README.md) | Validation, duplicate detection, review integrity, replay prevention | 9 tests passed |
 
-[Browse source and run instructions](labs/README.md) · [CI workflow runs](https://github.com/nordesteiasolucoes/nordesteiasolucoes/actions)
+[Browse source and run instructions](labs/README.md) · [Passing GitHub Actions run](https://github.com/nordesteiasolucoes/nordesteiasolucoes/actions/runs/52578518357)
 
 ## Engineering toolkit
 
